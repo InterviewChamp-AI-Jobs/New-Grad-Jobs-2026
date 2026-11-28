@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,160 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,162 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,160, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,162, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Entry-level roles for new grads and early-career job seekers. **5,160 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Rothy's](https://jobs.ashbyhq.com/Rothys)** | **[Loss Prevention Associate - Fifth Avenue](https://interviewchamp.ai/jobs/rothys-loss-prevention-associate-fifth-avenue-3a1e1a9c-adc8-457b-bf83-b93fc6359f7d?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York City, NY | On-site |  | Nov 28 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Operations Associate](https://interviewchamp.ai/jobs/clera-operations-associate-623dec8b-b201-44ee-9d45-c13aee785971?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Salt Lake City (Remote) | Remote | $55k–$65k | Nov 28 |
 | **[CSC Generation](https://jobs.lever.co/cscgeneration-2)** | **[Seasonal Sales Associate (Sur La Table)](https://interviewchamp.ai/jobs/cscgeneration-2-seasonal-sales-associate-sur-la-table-3742c0d4-633d-48ac-aa86-31d8e4b1e443?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | King of Prussia, PA | On-site |  | Nov 28 |
 | **[Berlin City Auto Group](https://job-boards.greenhouse.io/berlincity)** | **[Automotive Sales Associate](https://interviewchamp.ai/jobs/berlincity-automotive-sales-associate-8218853003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | 586 Marshall Ave., Williston, VT 05495 | On-site |  | Nov 28 |
 | **[CannonDesign](http://www.cannondesign.com)** | **[Interior Designer - Entry Level](https://interviewchamp.ai/jobs/cannondesign-interior-designer-entry-level-8962298002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Dallas, TX | On-site |  | Nov 28 |
@@ -103,7 +105,6 @@ Entry-level roles for new grads and early-career job seekers. **5,160 are live r
 | **[XPENG](https://xpeng.com)** | **[Software Engineer - Computing Platform (New Graduate)](https://interviewchamp.ai/jobs/xpengmotors-software-engineer-computing-platform-new-graduate-8962912002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Santa Clara, CA | On-site |  | Nov 25 |
 | **[Murgado Automotive Group](https://jobs.lever.co/murgadoautomotive)** | **[Sales Associate - Mercedes Benz of Midlothian](https://interviewchamp.ai/jobs/murgadoautomotive-sales-associate-mercedes-benz-of-midlothian-7efda083-b19f-4827-ad65-a40f5396d4d5?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Midlothian, VA | On-site | $80k–$120k | Nov 25 |
 | **[Catalant](https://jobs.ashbyhq.com/catalant)** | **[Associate, Healthcare](https://interviewchamp.ai/jobs/catalant-associate-healthcare-ef21b93b-14bd-4e0f-903a-4e5f15c2a751?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Boston, MA, United States (Remote) | Remote | $90k–$120k | Nov 25 |
-| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Sales Development Associate](https://interviewchamp.ai/jobs/clera-sales-development-associate-60c28349-6bf6-43f0-899e-0085ec9eebe2?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | remote | Remote | $60k–$80k | Nov 25 |
 | **[Point72](https://point72.com)** | **[Macro And Alternatives Trade Support Associate](https://interviewchamp.ai/jobs/point72-macro-and-alternatives-trade-support-associate-8959743002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Stamford, CT | On-site | $135k–$170k | Nov 25 |
 | **[Vestwell](https://job-boards.greenhouse.io/vestwell)** | **[Associate, Software Engineer](https://interviewchamp.ai/jobs/vestwell-associate-software-engineer-8209363003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, NY \| Austin, TX \| King of Prussia, PA \| Scottsdale, AZ | On-site | $95k–$110k | Nov 25 |
 | **[Standardbots](https://jobs.ashbyhq.com/StandardBots)** | **[Accounts Payable/Receivable Associate](https://interviewchamp.ai/jobs/standardbots-accounts-payable-receivable-associate-d996e396-39e2-42f4-90a9-3394454aba9a?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | US (Remote) | Remote | $47k–$67k | Nov 25 |
@@ -181,8 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,160 are live r
 | **[Faherty Brand](https://fahertybrand.com)** | **[Seasonal Sales Associate, Part-Time - Columbus Ave](https://interviewchamp.ai/jobs/fahertybrand-seasonal-sales-associate-part-time-columbus-ave-5307038007?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, New York, United States | On-site |  | Nov 24 |
 | **[Faherty Brand](https://fahertybrand.com)** | **[Seasonal Sales Associate, Part-Time - Columbus Ave](https://interviewchamp.ai/jobs/fahertybrand-seasonal-sales-associate-part-time-columbus-ave-5307039007?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, New York, United States | On-site |  | Nov 24 |
 | **[Vaxcyte](https://boards.greenhouse.io/vaxcyte)** | **[Associate Scientist II, Immunoassay Development](https://interviewchamp.ai/jobs/vaxcyte-associate-scientist-ii-immunoassay-development-5371067008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Carlos, California, United States | On-site | $105k–$123k | Nov 24 |
-| **[BlackSky](https://boards.greenhouse.io/blacksky)** | **[Associate Buyer](https://interviewchamp.ai/jobs/blacksky-associate-buyer-8949199002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Tukwila, WA | On-site |  | Nov 24 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-11-28 17:39 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-28 23:46 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
