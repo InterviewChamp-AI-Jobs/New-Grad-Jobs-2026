@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,162 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,168 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,162, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,168, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,9 @@ Entry-level roles for new grads and early-career job seekers. **5,162 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Tecovas](https://tecovas.com)** | **[Sales Associate](https://interviewchamp.ai/jobs/tecovas-sales-associate-8944191002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Birmingham, AL | On-site |  | Nov 29 |
+| **[Parallel](https://job-boards.greenhouse.io/liveparalleljobs)** | **[Part-Time Retail Sales Associate - 3-6 hours/week](https://interviewchamp.ai/jobs/liveparalleljobs-part-time-retail-sales-associate-3-6-hours-week-8964625002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Walton Beach, Florida, United States | On-site |  | Nov 29 |
+| **[Parallel](https://job-boards.greenhouse.io/liveparalleljobs)** | **[Part-Time Retail Sales Associate 15-20 hours/week](https://interviewchamp.ai/jobs/liveparalleljobs-part-time-retail-sales-associate-15-20-hours-week-8964623002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Walton Beach, Florida, United States | On-site |  | Nov 29 |
 | **[Rothy's](https://jobs.ashbyhq.com/Rothys)** | **[Loss Prevention Associate - Fifth Avenue](https://interviewchamp.ai/jobs/rothys-loss-prevention-associate-fifth-avenue-3a1e1a9c-adc8-457b-bf83-b93fc6359f7d?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York City, NY | On-site |  | Nov 28 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Operations Associate](https://interviewchamp.ai/jobs/clera-operations-associate-623dec8b-b201-44ee-9d45-c13aee785971?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Salt Lake City (Remote) | Remote | $55k–$65k | Nov 28 |
 | **[CSC Generation](https://jobs.lever.co/cscgeneration-2)** | **[Seasonal Sales Associate (Sur La Table)](https://interviewchamp.ai/jobs/cscgeneration-2-seasonal-sales-associate-sur-la-table-3742c0d4-633d-48ac-aa86-31d8e4b1e443?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | King of Prussia, PA | On-site |  | Nov 28 |
@@ -179,10 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,162 are live r
 | **[ARMY TRANSPORTATION](https://www.usajobs.gov)** | **[Student Trainee (Information Technology)](https://interviewchamp.ai/jobs/army-transportation-usajobs-student-trainee-information-technology-894396600?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Schofield Barracks, Hawaii | On-site | $38,011–$49,417 | Nov 25 |
 | **[Family Health Care](https://baldwinfamilyhealthcare.bamboohr.com)** | **[Dental Assistant I](https://interviewchamp.ai/jobs/baldwinfamilyhealthcare-dental-assistant-i-1055?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | White Cloud, Michigan, United States | On-site |  | Nov 25 |
 | **[Golden Pet Brands](https://job-boards.greenhouse.io/goldenpetbrands)** | **[Quality Assurance Associate I](https://interviewchamp.ai/jobs/goldenpetbrands-quality-assurance-associate-i-4745106005?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Onsite (Chatsworth, CA) | On-site |  | Nov 24 |
-| **[Faherty Brand](https://fahertybrand.com)** | **[Seasonal Sales Associate, Part-Time - Columbus Ave](https://interviewchamp.ai/jobs/fahertybrand-seasonal-sales-associate-part-time-columbus-ave-5307038007?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, New York, United States | On-site |  | Nov 24 |
-| **[Faherty Brand](https://fahertybrand.com)** | **[Seasonal Sales Associate, Part-Time - Columbus Ave](https://interviewchamp.ai/jobs/fahertybrand-seasonal-sales-associate-part-time-columbus-ave-5307039007?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, New York, United States | On-site |  | Nov 24 |
-| **[Vaxcyte](https://boards.greenhouse.io/vaxcyte)** | **[Associate Scientist II, Immunoassay Development](https://interviewchamp.ai/jobs/vaxcyte-associate-scientist-ii-immunoassay-development-5371067008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Carlos, California, United States | On-site | $105k–$123k | Nov 24 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-11-28 23:46 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-29 07:42 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
