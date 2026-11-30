@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,166 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,170 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,166, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,170, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,9 @@ Entry-level roles for new grads and early-career job seekers. **5,166 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[SMCP NORTH AMERICA (US, CANADA)](https://job-boards.greenhouse.io/smcp)** | **[Retail FT Operations Associate (Stock), Sando/Maje @ Bloomingdale's SoHo, New York, NY](https://interviewchamp.ai/jobs/smcp-retail-ft-operations-associate-stock-sando-maje-bloomingdale-s-soho-new-york-ny-8964744002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, New York, United States | On-site |  | Nov 29 |
+| **[A1 Garage Door Service](https://jobs.ashbyhq.com/A1%20Garage%20Door%20Service)** | **[Warehouse Associate, Denver](https://interviewchamp.ai/jobs/a1-garage-door-service-warehouse-associate-denver-a448fb88-c2d3-49dc-a522-f8becc58c573?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Denver | On-site |  | Nov 29 |
+| **[Defense Commissary Agency](https://www.usajobs.gov)** | **[Store Associate](https://interviewchamp.ai/jobs/defense-commissary-agency-usajobs-store-associate-894465600?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Groton Submarine Base, Connecticut | On-site | $41,081–$53,408 | Nov 29 |
 | **[Tecovas](https://tecovas.com)** | **[Sales Associate](https://interviewchamp.ai/jobs/tecovas-sales-associate-8944191002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Birmingham, AL | On-site |  | Nov 29 |
 | **[Parallel](https://job-boards.greenhouse.io/liveparalleljobs)** | **[Part-Time Retail Sales Associate - 3-6 hours/week](https://interviewchamp.ai/jobs/liveparalleljobs-part-time-retail-sales-associate-3-6-hours-week-8964625002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Walton Beach, Florida, United States | On-site |  | Nov 29 |
 | **[Parallel](https://job-boards.greenhouse.io/liveparalleljobs)** | **[Part-Time Retail Sales Associate 15-20 hours/week](https://interviewchamp.ai/jobs/liveparalleljobs-part-time-retail-sales-associate-15-20-hours-week-8964623002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Walton Beach, Florida, United States | On-site |  | Nov 29 |
@@ -179,10 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,166 are live r
 | **[Oscar Health](https://oscarhealth.com)** | **[Associate, Authorization Services Regulatory Program Operations](https://interviewchamp.ai/jobs/oscar-associate-authorization-services-regulatory-program-operations-8414717?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, New York, United States | On-site | $96.9k–$127.1k | Nov 25 |
 | **[Penske Media Corp.](https://www.pmc.com)** | **[PMC\: Associate General Counsel, PMX Global, LLC](https://interviewchamp.ai/jobs/pmc-pmc-associate-general-counsel-pmx-global-llc-4758517005?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York - New York City Office | On-site | $140k–$160k | Nov 25 |
 | **[BillionToOne](https://billiontoone.com)** | **[Patient Billing Associate (Temporary)](https://interviewchamp.ai/jobs/billiontoone-patient-billing-associate-temporary-4748601005?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Remote | Remote | From $54.4k | Nov 25 |
-| **[ARMY TRANSPORTATION](https://www.usajobs.gov)** | **[Student Trainee (Information Technology)](https://interviewchamp.ai/jobs/army-transportation-usajobs-student-trainee-information-technology-894396600?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Schofield Barracks, Hawaii | On-site | $38,011–$49,417 | Nov 25 |
-| **[Family Health Care](https://baldwinfamilyhealthcare.bamboohr.com)** | **[Dental Assistant I](https://interviewchamp.ai/jobs/baldwinfamilyhealthcare-dental-assistant-i-1055?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | White Cloud, Michigan, United States | On-site |  | Nov 25 |
-| **[Golden Pet Brands](https://job-boards.greenhouse.io/goldenpetbrands)** | **[Quality Assurance Associate I](https://interviewchamp.ai/jobs/goldenpetbrands-quality-assurance-associate-i-4745106005?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Onsite (Chatsworth, CA) | On-site |  | Nov 24 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-11-29 17:58 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-11-30 00:28 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
