@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,333 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,332 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,333, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,332, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Entry-level roles for new grads and early-career job seekers. **5,333 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[1-800-GOT-JUNK?](https://job-boards.greenhouse.io/1800gotjunk)** | **[Junk and Route Sales Associate](https://interviewchamp.ai/jobs/1800gotjunk-junk-and-route-sales-associate-4535760009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Dallas, TX | On-site |  | Dec 5 |
+| **[Penumbra](https://jobs.lever.co/penumbrainc)** | **[Production Builder I](https://interviewchamp.ai/jobs/penumbrainc-production-builder-i-d2033b47-7644-4d64-bdf3-fa2cd8c0007b?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Salt Lake City, UT | On-site |  | Dec 5 |
 | **[BAYADA Home Health Care](https://jobs.bayada.com)** | **[School Behavioral Technician Trainee, Behavioral Health](https://interviewchamp.ai/jobs/bayada-school-behavioral-technician-trainee-behavioral-health-8973603002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Honokaa, HI 96727 \| 20.064814329 \| -155.48511445 | On-site |  | Dec 5 |
 | **[RVO Health](https://job-boards.greenhouse.io/rvohealth)** | **[Paid Media Associate](https://interviewchamp.ai/jobs/rvohealth-paid-media-associate-4761135005?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Charlotte, North Carolina, United States | On-site | $58k–$72k | Dec 5 |
 | **[Higgsfield](https://jobs.ashbyhq.com/higgsfieldai)** | **[Associate General Counsel, Growth](https://interviewchamp.ai/jobs/higgsfieldai-associate-general-counsel-growth-06e730f0-ea32-46e2-97d7-da326e82ecea?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Remote, USA | Remote | $286k–$374k | Dec 5 |
@@ -46,7 +48,6 @@ Entry-level roles for new grads and early-career job seekers. **5,333 are live r
 | **[SPS North America](https://job-boards.greenhouse.io/spsnorthamerica)** | **[Client Services Associate - Mailroom](https://interviewchamp.ai/jobs/spsnorthamerica-client-services-associate-mailroom-5502355008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, New York, United States | On-site |  | Dec 4 |
 | **[One Medical](http://www.onemedical.com)** | **[Nurse Practitioner or Physician Assistant - Post Graduate Mentorship Program](https://interviewchamp.ai/jobs/onemedical-nurse-practitioner-or-physician-assistant-post-graduate-mentorship-program-8448562?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Redwood City, CA | On-site | From $148.2k | Dec 4 |
 | **[PATH (People Assisting the Homeless)](https://epath.org)** | **[Maintenance Associate - Bridges at Kraemer (JR 5928)](https://interviewchamp.ai/jobs/epath-maintenance-associate-bridges-at-kraemer-jr-5928-6276553004?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Orange County | On-site |  | Dec 4 |
-| **[Howard Air](https://job-boards.greenhouse.io/howardair)** | **[HVAC Install Apprentice/Crew Member](https://interviewchamp.ai/jobs/howardair-hvac-install-apprentice-crew-member-5503123008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Phoenix, AZ | On-site | $70k–$80k | Dec 4 |
 | **[Fetch Package](https://jobs.lever.co/fetchpackage)** | **[Warehouse Associate - 1557](https://interviewchamp.ai/jobs/fetchpackage-warehouse-associate-1557-d1430d2d-ac41-4794-83a3-583f1e90039d?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Athens, GA - AHN1 | On-site |  | Dec 4 |
 | **[Fanatics Commerce](https://job-boards.greenhouse.io/fanaticscommerce)** | **[Retail Event Associate - Arnold Palmer Invitational](https://interviewchamp.ai/jobs/fanaticscommerce-retail-event-associate-arnold-palmer-invitational-4532852009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Orlando, FL, United States | On-site |  | Dec 4 |
 | **[Construction Resources](https://job-boards.greenhouse.io/constructionresources)** | **[Outside Sales Associate](https://interviewchamp.ai/jobs/constructionresources-outside-sales-associate-5501469008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | 223 West Oxmoor Road, Birmingham, AL, 35209 | On-site |  | Dec 4 |
@@ -181,8 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,333 are live r
 | **[SOL Mental Health](https://job-boards.greenhouse.io/solmentalhealth)** | **[Associate Therapist](https://interviewchamp.ai/jobs/solmentalhealth-associate-therapist-4731896005?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | 600 Third Avenue, 2nd Floor, New York, NY, 10016 | On-site |  | Dec 4 |
 | **[Hunter Douglas](https://jobs.hunterdouglas.com)** | **[Product Manager I](https://interviewchamp.ai/jobs/hunterdouglas-product-manager-i-8223609003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Broomfield, CO, United States | On-site | $97k–$120k | Dec 4 |
 | **[Mirai Bio, Inc.](https://job-boards.greenhouse.io/miraibio)** | **[Associate Scientist/Scientist I, Molecular Biology](https://interviewchamp.ai/jobs/miraibio-associate-scientist-scientist-i-molecular-biology-8971853002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Cambridge, MA | On-site | $96k–$126.5k | Dec 4 |
-| **[Flagship Pioneering, Inc.](https://flagshippioneering.com)** | **[Associate Scientist/Scientist I, Molecular Biology](https://interviewchamp.ai/jobs/flagshippioneeringinc-associate-scientist-scientist-i-molecular-biology-8956846002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Cambridge, MA USA | On-site | $96k–$126.5k | Dec 4 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-05 08:03 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-05 18:11 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
