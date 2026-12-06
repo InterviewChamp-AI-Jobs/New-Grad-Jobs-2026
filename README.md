@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,346 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,391 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,346, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,391, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,7 @@ Entry-level roles for new grads and early-career job seekers. **5,346 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Customer Service Representative I](https://interviewchamp.ai/jobs/clera-customer-service-representative-i-31201c98-87af-4651-a4fb-05df19660369?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Wayne, Indiana, United States | On-site |  | Dec 5 |
 | **[ARCO Companies](https://job-boards.greenhouse.io/arco)** | **[HR Specialist (Event, Training &amp; Associate Engagement)](https://interviewchamp.ai/jobs/arco-hr-specialist-event-training-associate-engagement-4535877009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Richmond Heights, MO, US | On-site |  | Dec 5 |
 | **[1-800-GOT-JUNK?](https://job-boards.greenhouse.io/1800gotjunk)** | **[Junk and Route Sales Associate](https://interviewchamp.ai/jobs/1800gotjunk-junk-and-route-sales-associate-4535760009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Dallas, TX | On-site |  | Dec 5 |
 | **[Penumbra](https://jobs.lever.co/penumbrainc)** | **[Production Builder I](https://interviewchamp.ai/jobs/penumbrainc-production-builder-i-d2033b47-7644-4d64-bdf3-fa2cd8c0007b?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Salt Lake City, UT | On-site |  | Dec 5 |
@@ -82,7 +83,6 @@ Entry-level roles for new grads and early-career job seekers. **5,346 are live r
 | **[Jenni Kayne](https://job-boards.greenhouse.io/jennikayne)** | **[Seasonal Sales Associate (Part Time) - Palm Beach](https://interviewchamp.ai/jobs/jennikayne-seasonal-sales-associate-part-time-palm-beach-6281146004?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Palm Beach, FL | On-site |  | Dec 4 |
 | **[Asset Living](https://job-boards.greenhouse.io/assetliving)** | **[Marketing Associate](https://interviewchamp.ai/jobs/assetliving-marketing-associate-6281130004?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Los Angeles, CA; Remote | Remote | $70k | Dec 4 |
 | **[OnBoard](https://job-boards.greenhouse.io/onboardmeetings)** | **[Customer Support Specialist I](https://interviewchamp.ai/jobs/onboardmeetings-customer-support-specialist-i-6280807004?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Indianapolis, Indiana, United States; United States | On-site | From $50k | Dec 4 |
-| **[Wedgewood Pharmacy](https://job-boards.greenhouse.io/wedgewoodpharmacy)** | **[Compounding Lab Support Associate](https://interviewchamp.ai/jobs/wedgewoodpharmacy-compounding-lab-support-associate-4533974009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Swedesboro, NJ | On-site |  | Dec 4 |
 | **[Jenni Kayne](https://job-boards.greenhouse.io/jennikayne)** | **[Sales Associate (Full Time) - Palm Beach](https://interviewchamp.ai/jobs/jennikayne-sales-associate-full-time-palm-beach-6281129004?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Palm Beach, FL | On-site |  | Dec 4 |
 | **[Cortica - Neurodevelopmental](https://job-boards.greenhouse.io/allcareers)** | **[Talent Acquisition Associate](https://interviewchamp.ai/jobs/allcareers-talent-acquisition-associate-8971848002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Remote | Remote | From $70.3k | Dec 4 |
 | **[Cortica](https://job-boards.greenhouse.io/cortica)** | **[Talent Acquisition Associate](https://interviewchamp.ai/jobs/cortica-talent-acquisition-associate-8971847002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Diego, California, United States | On-site | From $70.3k | Dec 4 |
@@ -185,4 +185,4 @@ Entry-level roles for new grads and early-career job seekers. **5,346 are live r
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-06 00:16 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-06 07:49 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
