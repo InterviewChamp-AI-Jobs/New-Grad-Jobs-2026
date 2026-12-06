@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,391 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,407 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,391, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,407, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Entry-level roles for new grads and early-career job seekers. **5,391 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Operations Associate](https://interviewchamp.ai/jobs/clera-operations-associate-e6cccb84-cf66-4d23-a224-e30110406430?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Salt Lake City (Remote) | Remote | $55k–$65k | Dec 6 |
+| **[Nasdaq](https://job-boards.greenhouse.io/nasdaq)** | **[Associate General Counsel - Global Ethics and Compliance Program](https://interviewchamp.ai/jobs/nasdaq-associate-general-counsel-global-ethics-and-compliance-program-4536728009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Philadelphia | On-site |  | Dec 6 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Customer Service Representative I](https://interviewchamp.ai/jobs/clera-customer-service-representative-i-31201c98-87af-4651-a4fb-05df19660369?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Wayne, Indiana, United States | On-site |  | Dec 5 |
 | **[ARCO Companies](https://job-boards.greenhouse.io/arco)** | **[HR Specialist (Event, Training &amp; Associate Engagement)](https://interviewchamp.ai/jobs/arco-hr-specialist-event-training-associate-engagement-4535877009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Richmond Heights, MO, US | On-site |  | Dec 5 |
 | **[1-800-GOT-JUNK?](https://job-boards.greenhouse.io/1800gotjunk)** | **[Junk and Route Sales Associate](https://interviewchamp.ai/jobs/1800gotjunk-junk-and-route-sales-associate-4535760009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Dallas, TX | On-site |  | Dec 5 |
@@ -180,9 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,391 are live r
 | **[Reducto](https://jobs.ashbyhq.com/reducto)** | **[Business Operations Associate](https://interviewchamp.ai/jobs/reducto-business-operations-associate-1d55adbf-5551-4f28-886a-1ae085286f11?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco Office | On-site | $100k–$140k | Dec 4 |
 | **[SOL Mental Health](https://job-boards.greenhouse.io/solmentalhealth)** | **[Associate Therapist](https://interviewchamp.ai/jobs/solmentalhealth-associate-therapist-4760722005?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | 1129 Northern Blvd Manhasset, NY 11030 | On-site |  | Dec 4 |
 | **[SOL Mental Health](https://job-boards.greenhouse.io/solmentalhealth)** | **[Associate Therapist](https://interviewchamp.ai/jobs/solmentalhealth-associate-therapist-4739047005?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | 425 Broadhollow Rd Melville, NY 11747 | On-site |  | Dec 4 |
-| **[SOL Mental Health](https://job-boards.greenhouse.io/solmentalhealth)** | **[Associate Therapist](https://interviewchamp.ai/jobs/solmentalhealth-associate-therapist-4731896005?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | 600 Third Avenue, 2nd Floor, New York, NY, 10016 | On-site |  | Dec 4 |
-| **[Hunter Douglas](https://jobs.hunterdouglas.com)** | **[Product Manager I](https://interviewchamp.ai/jobs/hunterdouglas-product-manager-i-8223609003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Broomfield, CO, United States | On-site | $97k–$120k | Dec 4 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-06 07:49 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-06 17:59 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
