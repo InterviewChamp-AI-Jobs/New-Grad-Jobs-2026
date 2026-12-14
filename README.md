@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,531 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,534 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,531, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,534, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,10 @@ Entry-level roles for new grads and early-career job seekers. **5,531 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[BLP Digital](https://jobs.ashbyhq.com/blp-digital)** | **[Founding People and Associate Manager](https://interviewchamp.ai/jobs/blp-digital-founding-people-and-associate-manager-04a505af-2e15-41ab-a5c9-3e48057f50cc?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Boston | On-site |  | Dec 14 |
+| **[Bureau of Prisons/Federal Prison System](https://www.usajobs.gov)** | **[Psychologist (Psychology Postdoctoral Trainee)](https://interviewchamp.ai/jobs/bureau-of-prisons-federal-prison-system-usajobs-psychologist-psychology-postdoctoral-trainee-896483100?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Tucson, Arizona; Englewood, Colorado; Danbury, Connecticut (+10 more) | On-site | $74,678–$114,413 | Dec 14 |
+| **[Dragos](https://job-boards.greenhouse.io/dragos)** | **[Associate OT Security Analyst (US)](https://interviewchamp.ai/jobs/dragos-associate-ot-security-analyst-us-5502454008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | United States | On-site | From $68k | Dec 14 |
+| **[Zuru](https://jobs.ashbyhq.com/zuru)** | **[Junior Key Account Manager - Walmart](https://interviewchamp.ai/jobs/zuru-junior-key-account-manager-walmart-42266598-9762-45e7-a011-72fb7629508e?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Bentonville \| United States | On-site |  | Dec 13 |
 | **[Ampersand](https://jobs.ashbyhq.com/Ampersand)** | **[Founder's Associate](https://interviewchamp.ai/jobs/ampersand-founder-s-associate-ce2a3514-1481-482e-88cd-4788294fc809?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco (Remote) | Remote | $130k–$170k | Dec 13 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Operations Associate](https://interviewchamp.ai/jobs/clera-operations-associate-992fe794-1414-4eb6-b9fd-d245fba0c9a8?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | remote | Remote | $55k–$65k | Dec 13 |
 | **[Elise AI](https://jobs.ashbyhq.com/EliseAI)** | **[GTM Strategy and Operations Associate \| Housing](https://interviewchamp.ai/jobs/eliseai-gtm-strategy-and-operations-associate-housing-bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York City | On-site | $110k–$140k | Dec 13 |
@@ -178,11 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,531 are live r
 | **[Veterans Health Administration](https://www.usajobs.gov)** | **[VCS - Accounting Technician I](https://interviewchamp.ai/jobs/veterans-health-administration-usajobs-vcs-accounting-technician-i-896323900?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Saint Louis, Missouri | On-site | $49,364 | Dec 11 |
 | **[U.S. Coast Guard](https://www.usajobs.gov)** | **[Marine Inspector/PSCO-Apprentice](https://interviewchamp.ai/jobs/u-s-coast-guard-usajobs-marine-inspector-psco-apprentice-896274700?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Staten Island, New York | On-site | $88,005–$137,128 | Dec 11 |
 | **[Withwisdom](https://jobs.ashbyhq.com/withwisdom)** | **[Client Onboarding Associate](https://interviewchamp.ai/jobs/withwisdom-client-onboarding-associate-125cb2b2-9208-4b19-b81e-a74dc3d4c2cc?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Remote | Remote |  | Dec 11 |
-| **[Parallel](https://job-boards.greenhouse.io/liveparalleljobs)** | **[Part-Time Retail Sales Associate](https://interviewchamp.ai/jobs/liveparalleljobs-part-time-retail-sales-associate-8982351002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Brookline, Massachusetts, United States | On-site |  | Dec 11 |
-| **[Netic](https://jobs.ashbyhq.com/netic)** | **[Forward Deployed Engineer (New Grad)](https://interviewchamp.ai/jobs/netic-forward-deployed-engineer-new-grad-6cf904cf-6859-447d-a6c8-69cdc22ed717?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco | On-site | $145k–$330k | Dec 11 |
-| **[Netic](https://jobs.ashbyhq.com/netic)** | **[Software Engineer, Product (New Grad)](https://interviewchamp.ai/jobs/netic-software-engineer-product-new-grad-6186933a-249f-4700-a690-ebc621a24baf?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco | On-site | $145k–$330k | Dec 11 |
-| **[Roblox](https://roblox.com)** | **[\[2027\] Data Scientist - PhD Early Career - Economy](https://interviewchamp.ai/jobs/roblox-2027-data-scientist-phd-early-career-economy-8379556?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Mateo, CA, United States | On-site | $189.6k–$225.8k | Dec 11 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-13 21:57 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-14 14:31 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
