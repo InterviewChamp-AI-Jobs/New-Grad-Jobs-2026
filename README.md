@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,421 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,418 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,421, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,418, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,9 @@ Entry-level roles for new grads and early-career job seekers. **5,421 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[EquipmentShare](https://www.equipmentshare.com)** | **[Sales Associate](https://interviewchamp.ai/jobs/equipmentsharecom-sales-associate-8496674?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Arab, AL (Materials) | On-site |  | Dec 17 |
+| **[Helicon](https://jobs.ashbyhq.com/helicon)** | **[Associate Engineer (New Grad)](https://interviewchamp.ai/jobs/helicon-associate-engineer-new-grad-bdbce77f-c5cf-4601-bd5c-4743d7942bd8?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Los Angeles (Torrance) | On-site |  | Dec 17 |
+| **[CityVet DVM](https://job-boards.greenhouse.io/cityvetinc)** | **[Client Service Specialist - CSS Associate](https://interviewchamp.ai/jobs/cityvetinc-client-service-specialist-css-associate-4557251009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Addison; Dallas, TX | On-site |  | Dec 17 |
 | **[Spyre Therapeutics](https://job-boards.greenhouse.io/spyretherapeutics)** | **[Translational Sample Operations Associate](https://interviewchamp.ai/jobs/spyretherapeutics-translational-sample-operations-associate-5508862008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | US- Remote | Remote | $77.9k–$86.2k | Dec 17 |
 | **[Torchdental](https://jobs.lever.co/torchdental)** | **[Strategy and Operations Associate](https://interviewchamp.ai/jobs/torchdental-strategy-and-operations-associate-ad789ce5-1033-42bb-947a-c47394b9e08f?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, New York | On-site |  | Dec 17 |
 | **[Lemonade](https://jobs.ashbyhq.com/Lemonade)** | **[Actuarial Associate, Car](https://interviewchamp.ai/jobs/lemonade-actuarial-associate-car-52253821-0da3-4eab-9df2-a31060170219?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Remote | Remote |  | Dec 17 |
@@ -179,10 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,421 are live r
 | **[Judicial Branch Headquarters](https://www.usajobs.gov)** | **[Research Associate](https://interviewchamp.ai/jobs/judicial-branch-headquarters-usajobs-research-associate-896963300?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Washington, District of Columbia | On-site | $152,291–$159,906 | Dec 16 |
 | **[Corvias Corporate Services, LLC](https://job-boards.greenhouse.io/corviascorporateservicesllc)** | **[Resident Associate](https://interviewchamp.ai/jobs/corviascorporateservicesllc-resident-associate-4556002009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Meade, Maryland, United States | On-site |  | Dec 16 |
 | **[Centria Autism](https://job-boards.greenhouse.io/centriaautism)** | **[Entry Level Operations Role](https://interviewchamp.ai/jobs/centriaautism-entry-level-operations-role-8988313002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Greenwood, Indiana, United States | On-site |  | Dec 16 |
-| **[Centria Autism](https://job-boards.greenhouse.io/centriaautism)** | **[Entry Level Operations Role](https://interviewchamp.ai/jobs/centriaautism-entry-level-operations-role-8988295002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Grand Rapids, Michigan, United States | On-site |  | Dec 16 |
-| **[Centria Autism](https://job-boards.greenhouse.io/centriaautism)** | **[Entry Level Operations Role](https://interviewchamp.ai/jobs/centriaautism-entry-level-operations-role-8988288002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Saint Joseph, Michigan, United States | On-site |  | Dec 16 |
-| **[Commander, Navy Installations Command](https://www.usajobs.gov)** | **[Front Desk Associate](https://interviewchamp.ai/jobs/commander-navy-installations-command-usajobs-front-desk-associate-896917800?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Naval Air Station Key West, Florida | On-site |  | Dec 16 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-17 06:13 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-17 13:28 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
