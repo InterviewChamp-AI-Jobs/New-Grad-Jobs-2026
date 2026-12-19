@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,448 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,444 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,448, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,444, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,8 @@ Entry-level roles for new grads and early-career job seekers. **5,448 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Olympus Property](https://job-boards.greenhouse.io/olympusproperty)** | **[Business Manager - University Commons](https://interviewchamp.ai/jobs/olympusproperty-business-manager-university-commons-8239760003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Williston, ND | On-site | $75k–$78k | Dec 19 |
+| **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Customer Service Representative, Level 1](https://interviewchamp.ai/jobs/clera-customer-service-representative-level-1-a860a3ba-e26d-4746-a6b4-a5ad9b38a709?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Wayne, Indiana, United States | On-site |  | Dec 19 |
 | **[Away](https://jobs.ashbyhq.com/Away)** | **[Sales Associate, Domain Northside (Part-Time)](https://interviewchamp.ai/jobs/away-sales-associate-domain-northside-part-time-47f893c9-018d-4aec-8598-058ab20e353b?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Austin\: Domain Northside | On-site |  | Dec 19 |
 | **[Olsson](https://job-boards.greenhouse.io/olsson)** | **[Design Associate – Transmission Line Design (PLS-CADD)](https://interviewchamp.ai/jobs/olsson-design-associate-transmission-line-design-pls-cadd-5516098008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Worth, TX; Texas - Remote | Remote |  | Dec 19 |
 | **[Olsson](https://job-boards.greenhouse.io/olsson)** | **[Design Associate – Transmission Line Design (PLS-CADD)](https://interviewchamp.ai/jobs/olsson-design-associate-transmission-line-design-pls-cadd-5516097008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Phoenix, AZ; San Diego, CA | On-site | $94k–$124k | Dec 19 |
@@ -180,9 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,448 are live r
 | **[United States Army Installation Management Command](https://www.usajobs.gov)** | **[CYS Program Associate Technology Lab NF-03](https://interviewchamp.ai/jobs/united-states-army-installation-management-command-usajobs-cys-program-associate-technology-lab-nf-03-897322700?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Irwin, California | On-site | $58,827–$76,476 | Dec 18 |
 | **[United States Army Installation Management Command](https://www.usajobs.gov)** | **[CYS Program Associate Homework Lab NF-03](https://interviewchamp.ai/jobs/united-states-army-installation-management-command-usajobs-cys-program-associate-homework-lab-nf-03-897322600?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Irwin, California | On-site | $58,827–$76,476 | Dec 18 |
 | **[Western Area Power Administration](https://www.usajobs.gov)** | **[Electronic Integrated Systems Mechanic (EEC) - Apprentice](https://interviewchamp.ai/jobs/western-area-power-administration-usajobs-electronic-integrated-systems-mechanic-eec-apprentice-897317600?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Coolidge, Arizona; Page, Arizona; Parker, Arizona (+30 more) | On-site |  | Dec 18 |
-| **[Defense Commissary Agency](https://www.usajobs.gov)** | **[Student Trainee (Sales Store Checker)](https://interviewchamp.ai/jobs/defense-commissary-agency-usajobs-student-trainee-sales-store-checker-897278100?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Knox, Kentucky | On-site |  | Dec 18 |
-| **[Astranis](https://astranis.com)** | **[PCBA Associate Manufacturing Engineer (Winter 2027)](https://interviewchamp.ai/jobs/astranis-pcba-associate-manufacturing-engineer-winter-2027-4737314006?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco, CA | On-site |  | Dec 18 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-19 19:09 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-19 23:55 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
