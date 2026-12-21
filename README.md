@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,429 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,416 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,429, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,416, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,7 @@ Entry-level roles for new grads and early-career job seekers. **5,429 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Reformation](https://job-boards.greenhouse.io/reformation)** | **[Sales Associate, Part-Time - Broadway Plaza](https://interviewchamp.ai/jobs/reformation-sales-associate-part-time-broadway-plaza-8383846?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Walnut Creek, CA | On-site |  | Dec 20 |
 | **[Seneca Holdings](https://senecaholdings.com)** | **[IT Junior Developer](https://interviewchamp.ai/jobs/shinvestmentsllc-it-junior-developer-4766149005?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Remote | Remote |  | Dec 20 |
 | **[Olympus Property](https://job-boards.greenhouse.io/olympusproperty)** | **[Business Manager - University Commons](https://interviewchamp.ai/jobs/olympusproperty-business-manager-university-commons-8239760003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Williston, ND | On-site | $75k–$78k | Dec 19 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Customer Service Representative, Level 1](https://interviewchamp.ai/jobs/clera-customer-service-representative-level-1-a860a3ba-e26d-4746-a6b4-a5ad9b38a709?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Wayne, Indiana, United States | On-site |  | Dec 19 |
@@ -181,8 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,429 are live r
 | **[Triumvirate Environmental](https://job-boards.greenhouse.io/triumvirateenvironmental)** | **[Associate Environmental Project Manager II](https://interviewchamp.ai/jobs/triumvirateenvironmental-associate-environmental-project-manager-ii-4737276006?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Somerville, MA | On-site | $80k–$95k | Dec 18 |
 | **[United States Army Installation Management Command](https://www.usajobs.gov)** | **[CYS Program Associate Technology Lab NF-03](https://interviewchamp.ai/jobs/united-states-army-installation-management-command-usajobs-cys-program-associate-technology-lab-nf-03-897322700?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Irwin, California | On-site | $58,827–$76,476 | Dec 18 |
 | **[United States Army Installation Management Command](https://www.usajobs.gov)** | **[CYS Program Associate Homework Lab NF-03](https://interviewchamp.ai/jobs/united-states-army-installation-management-command-usajobs-cys-program-associate-homework-lab-nf-03-897322600?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Fort Irwin, California | On-site | $58,827–$76,476 | Dec 18 |
-| **[Western Area Power Administration](https://www.usajobs.gov)** | **[Electronic Integrated Systems Mechanic (EEC) - Apprentice](https://interviewchamp.ai/jobs/western-area-power-administration-usajobs-electronic-integrated-systems-mechanic-eec-apprentice-897317600?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Coolidge, Arizona; Page, Arizona; Parker, Arizona (+30 more) | On-site |  | Dec 18 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-20 19:24 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-21 00:30 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
