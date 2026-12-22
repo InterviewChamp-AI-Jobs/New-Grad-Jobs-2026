@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,402 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,390 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,402, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,390, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,7 +32,9 @@ Entry-level roles for new grads and early-career job seekers. **5,402 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Aurora Operations Inc](https://jobs.ashbyhq.com/aurora-operations-inc)** | **[IT Support Specialist I](https://interviewchamp.ai/jobs/aurora-operations-inc-it-support-specialist-i-fcb3a054-12de-4438-af1e-37758310293f?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Pittsburgh, PA (Remote) | Remote | $79k–$119k | Dec 22 |
 | **[Torchdental](https://jobs.lever.co/torchdental)** | **[Strategic Growth Associate](https://interviewchamp.ai/jobs/torchdental-strategic-growth-associate-630d3117-64a4-418f-b5cd-4f3b6c00feec?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Austin, Texas | On-site |  | Dec 22 |
+| **[AppliedVR](https://www.appliedvr.io)** | **[Patient Support Associate](https://interviewchamp.ai/jobs/appliedvr-patient-support-associate-5517880008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Remote | Remote |  | Dec 22 |
 | **[Base Power](https://jobs.ashbyhq.com/base-power)** | **[In-Store Energy Sales Associate (Dallas)](https://interviewchamp.ai/jobs/base-power-in-store-energy-sales-associate-dallas-94bc633d-b22d-49fa-b629-fcc92f0fa6bb?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Dallas, TX | On-site | $96.6k–$101.6k | Dec 22 |
 | **[Faherty Brand](https://fahertybrand.com)** | **[Sales Associate, Part-Time - Palmer Square](https://interviewchamp.ai/jobs/fahertybrand-sales-associate-part-time-palmer-square-5329294007?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Princeton, New Jersey, United States | On-site |  | Dec 22 |
 | **[Comun](https://jobs.ashbyhq.com/comun)** | **[Growth Operations Associate](https://interviewchamp.ai/jobs/comun-growth-operations-associate-f01c53b4-a490-441e-8ee9-ea12c4d996a6?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | NYC Office | On-site |  | Dec 22 |
@@ -180,9 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,402 are live r
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Finance Operations Associate](https://interviewchamp.ai/jobs/clera-finance-operations-associate-a8f0d623-18ef-4853-84e1-415fe456c3b8?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco | On-site | $100k–$165k | Dec 19 |
 | **[Fanatics Collectibles](https://job-boards.greenhouse.io/fanaticscollectibles)** | **[Collector Fulfillment Associate](https://interviewchamp.ai/jobs/fanaticscollectibles-collector-fulfillment-associate-4560872009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Allen, TX, United States | On-site |  | Dec 19 |
 | **[Conviva](https://job-boards.greenhouse.io/conviva)** | **[Marketing Associate](https://interviewchamp.ai/jobs/conviva-marketing-associate-8239348003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Foster City, CA (On-Site) | On-site | $80k–$125k | Dec 19 |
-| **[Nourish](https://job-boards.greenhouse.io/usenourish)** | **[Provider Partnerships Associate (Territory Sales)](https://interviewchamp.ai/jobs/usenourish-provider-partnerships-associate-territory-sales-5511791008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Detroit, MI | On-site |  | Dec 19 |
-| **[Cloudflare](https://cloudflare.com)** | **[University / Early Talent Recruiter](https://interviewchamp.ai/jobs/cloudflare-university-early-talent-recruiter-8499944?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Austin, TX, United States | Hybrid |  | Dec 19 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-22 02:44 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-22 10:29 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
