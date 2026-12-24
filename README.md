@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,381 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,376 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,381, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,376, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,9 @@ Entry-level roles for new grads and early-career job seekers. **5,381 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Hadrian](https://jobs.ashbyhq.com/hadrian-automation)** | **[Growth Strategy Associate](https://interviewchamp.ai/jobs/hadrian-automation-growth-strategy-associate-47c759dd-f108-4f02-bc01-7786c323413d?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Los Angeles, CA | On-site | $130k–$195k | Dec 24 |
+| **[San Francisco Campus for Jewish Living](https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving)** | **[Junior IT Service Desk Analyst](https://interviewchamp.ai/jobs/sanfranciscocampusforjewishliving-junior-it-service-desk-analyst-4562230009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | 302 Silver Ave. San Francisco, CA 94112 | On-site |  | Dec 24 |
+| **[Philadelphia Phillies - Baseball Operations](https://job-boards.greenhouse.io/philliesbaseballoperations)** | **[Performance Lab Associate, Baseball Research](https://interviewchamp.ai/jobs/philliesbaseballoperations-performance-lab-associate-baseball-research-8242803003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Clearwater, FL | On-site |  | Dec 24 |
 | **[Kapitus](https://job-boards.greenhouse.io/kapitus)** | **[Compliance Programs Associate](https://interviewchamp.ai/jobs/kapitus-compliance-programs-associate-4568033009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Virginia - Remote | Remote | $62.8k–$100.8k | Dec 23 |
 | **[The Emily Program](https://job-boards.greenhouse.io/the858emily123program)** | **[Behavioral Health Technician I](https://interviewchamp.ai/jobs/the858emily123program-behavioral-health-technician-i-5517575008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | 4 Nickerson Street, Suite 300 Seattle, WA 98109 | On-site |  | Dec 23 |
 | **[Abby Care](https://jobs.ashbyhq.com/abby-care)** | **[Family Support Associate](https://interviewchamp.ai/jobs/abby-care-family-support-associate-28bdfe88-a37f-480d-a292-c4024d4257b0?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Indianapolis, Indiana, United States (Remote) | Remote | $55k–$71k | Dec 23 |
@@ -179,10 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,381 are live r
 | **[ATOMS Careers page](https://job-boards.greenhouse.io/cssmerge)** | **[Maintenance Technician I](https://interviewchamp.ai/jobs/cssmerge-maintenance-technician-i-8997788002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, NY | On-site |  | Dec 22 |
 | **[CloudKitchens](https://job-boards.greenhouse.io/css)** | **[Maintenance Technician I](https://interviewchamp.ai/jobs/css-maintenance-technician-i-8997782002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York, NY | On-site |  | Dec 22 |
 | **[Meow](https://jobs.ashbyhq.com/meow)** | **[GTM Associate](https://interviewchamp.ai/jobs/meow-gtm-associate-24e08b09-f7fe-4271-863c-ecc3d73d9fba?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | New York City | On-site |  | Dec 22 |
-| **[DoorDash USA](https://job-boards.greenhouse.io/doordashusa)** | **[Associate, Retail Partnerships](https://interviewchamp.ai/jobs/doordashusa-associate-retail-partnerships-8509858?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | On-site | $106.1k–$156k | Dec 22 |
-| **[Zeeco](https://zeeco.com)** | **[Entry Level Structural/Civil/Mechanical Engineer](https://interviewchamp.ai/jobs/zeeco-entry-level-structural-civil-mechanical-engineer-b06ec6e2-b787-4d23-9411-2444072e76dc?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Tulsa, Oklahoma | On-site |  | Dec 22 |
-| **[Zeeco](https://zeeco.com)** | **[Entry Level Process Engineer - Flares](https://interviewchamp.ai/jobs/zeeco-entry-level-process-engineer-flares-00a7d8a1-f438-4f23-aeaa-7d279fdc5671?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Tulsa, Oklahoma | On-site |  | Dec 22 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-24 01:34 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-24 10:41 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
