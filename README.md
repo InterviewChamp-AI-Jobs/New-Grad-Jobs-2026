@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,361 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,358 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,361, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,358, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,10 @@ Entry-level roles for new grads and early-career job seekers. **5,361 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Cortica - Neurodevelopmental](https://job-boards.greenhouse.io/allcareers)** | **[Entry-Level Behavior Technician – Paid Training](https://interviewchamp.ai/jobs/allcareers-entry-level-behavior-technician-paid-training-8999956002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Woburn, MA | On-site |  | Dec 25 |
+| **[Cortica - Neurodevelopmental](https://job-boards.greenhouse.io/allcareers)** | **[Entry Level Play Based Behavior Therapist](https://interviewchamp.ai/jobs/allcareers-entry-level-play-based-behavior-therapist-8999955002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | North Hollywood, California | On-site |  | Dec 25 |
+| **[Cortica - Neurodevelopmental](https://job-boards.greenhouse.io/allcareers)** | **[Entry Level Behavioral Specialist (Paid Training)](https://interviewchamp.ai/jobs/allcareers-entry-level-behavioral-specialist-paid-training-8999954002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Glendale, CA | On-site |  | Dec 25 |
+| **[1-800-GOT-JUNK?](https://job-boards.greenhouse.io/1800gotjunk)** | **[Junk and Route Sales Associate](https://interviewchamp.ai/jobs/1800gotjunk-junk-and-route-sales-associate-4568826009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Dallas, TX | On-site |  | Dec 25 |
 | **[Shield](https://jobs.ashbyhq.com/shield)** | **[Engineer I, Flight Test - New Grad - 6219](https://interviewchamp.ai/jobs/shield-engineer-i-flight-test-new-grad-6219-be1430ea-f612-4271-ae5b-29e653b043b6?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Diego, CA, US | On-site | $77k–$115k | Dec 24 |
 | **[YQN](https://job-boards.greenhouse.io/yqn)** | **[Supply Chain Management Trainee - Savannah GA](https://interviewchamp.ai/jobs/yqn-supply-chain-management-trainee-savannah-ga-4568790009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Pooler, Georgia, United States, Buford, Georgia, United States | On-site |  | Dec 24 |
 | **[Banner Bank](https://jobs.lever.co/bannerbank)** | **[Banker I](https://interviewchamp.ai/jobs/bannerbank-banker-i-fe40bd5a-c27b-4013-805f-9c8239111da7?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | La Grande, Oregon | On-site |  | Dec 24 |
@@ -178,11 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,361 are live r
 | **[Hunter Douglas](https://jobs.hunterdouglas.com)** | **[Product Manager I](https://interviewchamp.ai/jobs/hunterdouglas-product-manager-i-8242095003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Broomfield, CO, United States | On-site | $97k–$120k | Dec 22 |
 | **[Vicicollection](https://jobs.lever.co/vicicollection)** | **[Associate Merchandise Planner](https://interviewchamp.ai/jobs/vicicollection-associate-merchandise-planner-d7b254ce-e16d-4f63-84c1-cffab34a3f29?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | California (Remote) | Remote | $80k–$90k | Dec 22 |
 | **[Mercor](https://mercor.io)** | **[Data Partnerships Associate](https://interviewchamp.ai/jobs/mercor-data-partnerships-associate-63c60be0-6b52-4037-910f-dae8d21aa41d?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco | On-site | $120k–$130k | Dec 22 |
-| **[DoorDash USA](https://job-boards.greenhouse.io/doordashusa)** | **[GTM Engineer, B2B Marketing Technology (Associate Manager, Growth Marketing)](https://interviewchamp.ai/jobs/doordashusa-gtm-engineer-b2b-marketing-technology-associate-manager-growth-marketing-8510190?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO; Los Angeles, CA; Miami, FL; New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale, CA; Washington D.C. | On-site | $108.8k–$160k | Dec 22 |
-| **[Human Interest](https://job-boards.greenhouse.io/humaninterest)** | **[Client Relationship Manager I](https://interviewchamp.ai/jobs/humaninterest-client-relationship-manager-i-8510224?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | United States, Remote | Remote | $70k–$75k | Dec 22 |
-| **[Aprio](https://jobs.lever.co/Aprio)** | **[Associate, Client Accounting &amp; Advisory Services - Aerospace, Defense &amp; Government Services](https://interviewchamp.ai/jobs/aprio-associate-client-accounting-advisory-services-aerospace-defense-government-services-ee5643d7-70e0-405e-aaa1-15870bd8a776?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Columbia, MD (Remote) | Remote | $66.7k–$101.1k | Dec 22 |
-| **[Michels Corporation](https://job-boards.eu.greenhouse.io)** | **[Associate Construction Project Manager - Substations - Michels Power, Inc.](https://interviewchamp.ai/jobs/michelscorporation-associate-construction-project-manager-substations-michels-power-inc-5087530101?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Syracuse, NY | On-site | $83k–$108k | Dec 22 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-25 10:48 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-25 18:50 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
