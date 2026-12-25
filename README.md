@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,351 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,361 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,351, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,361, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -97,7 +97,7 @@ Entry-level roles for new grads and early-career job seekers. **5,351 are live r
 | **[GeoTek Operations Limited](https://www.geotekusa.com)** | **[Entry Level Field Technician](https://interviewchamp.ai/jobs/geotekoperationslimited-entry-level-field-technician-5519640008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Meridian, Idaho | On-site |  | Dec 23 |
 | **[Heartworksvt](https://jobs.lever.co/heartworksvt)** | **[Childcare Teacher Associate](https://interviewchamp.ai/jobs/heartworksvt-childcare-teacher-associate-6d0f887a-a2c3-468c-822e-5c364859da9c?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Shelburne, VT | On-site |  | Dec 23 |
 | **[Standardsubsea](https://jobs.ashbyhq.com/standardsubsea)** | **[Operations Associate](https://interviewchamp.ai/jobs/standardsubsea-operations-associate-34880d86-3436-45a7-8e63-edbcf55fa82b?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | El Segundo, CA | On-site | $75k–$100k | Dec 23 |
-| **[Standardsubsea](https://jobs.ashbyhq.com/standardsubsea)** | **[Founder’s Associate](https://interviewchamp.ai/jobs/standardsubsea-founder-s-associate-fefa94f3-e3cd-4523-ade6-b967e41a7cce?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | El Segundo, CA | On-site | $105k–$145k | Dec 23 |
+| **[Standardsubsea](https://jobs.ashbyhq.com/standardsubsea)** | **[Founder’s Associate](https://interviewchamp.ai/jobs/standardsubsea-founder-s-associate-fefa94f3-e3cd-4523-ade6-b967e41a7cce?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | El Segundo, CA | On-site | $100k–$135k | Dec 23 |
 | **[Standardsubsea](https://jobs.ashbyhq.com/standardsubsea)** | **[Growth Associate](https://interviewchamp.ai/jobs/standardsubsea-growth-associate-6cf89138-4bb8-4349-9d58-c8bfb1640ab0?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | El Segundo, CA | On-site | $90k–$125k | Dec 23 |
 | **[DH Pace](https://job-boards.greenhouse.io/dhpace)** | **[Project Administrator-Entry level](https://interviewchamp.ai/jobs/dhpace-project-administrator-entry-level-5519628008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Springfield MO | On-site |  | Dec 23 |
 | **[Moltenindustries](https://jobs.lever.co/moltenindustries)** | **[Research Associate - Acid Purification](https://interviewchamp.ai/jobs/moltenindustries-research-associate-acid-purification-0e4308c7-27be-4f38-8dd3-bbdff0a76a86?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Oakland, California | On-site | $85k–$115k | Dec 23 |
@@ -185,4 +185,4 @@ Entry-level roles for new grads and early-career job seekers. **5,351 are live r
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-25 01:27 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-25 10:48 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
