@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,364 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,369 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,364, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,369, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -32,6 +32,7 @@ Entry-level roles for new grads and early-career job seekers. **5,364 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Garage Door Doctor](https://jobs.ashbyhq.com/garage-door-doctor)** | **[Garage Door Install Apprentice, Houston TX](https://interviewchamp.ai/jobs/garage-door-doctor-garage-door-install-apprentice-houston-tx-7357f90c-644d-4c89-a35a-9da8802b8387?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Houston, TX | On-site |  | Dec 26 |
 | **[Cortica - Neurodevelopmental](https://job-boards.greenhouse.io/allcareers)** | **[Entry-Level Behavior Technician – Paid Training](https://interviewchamp.ai/jobs/allcareers-entry-level-behavior-technician-paid-training-8999956002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Woburn, MA | On-site |  | Dec 25 |
 | **[Cortica - Neurodevelopmental](https://job-boards.greenhouse.io/allcareers)** | **[Entry Level Play Based Behavior Therapist](https://interviewchamp.ai/jobs/allcareers-entry-level-play-based-behavior-therapist-8999955002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | North Hollywood, California | On-site |  | Dec 25 |
 | **[Cortica - Neurodevelopmental](https://job-boards.greenhouse.io/allcareers)** | **[Entry Level Behavioral Specialist (Paid Training)](https://interviewchamp.ai/jobs/allcareers-entry-level-behavioral-specialist-paid-training-8999954002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Glendale, CA | On-site |  | Dec 25 |
@@ -181,8 +182,7 @@ Entry-level roles for new grads and early-career job seekers. **5,364 are live r
 | **[DH Pace](https://job-boards.greenhouse.io/dhpace)** | **[Residential Install Technician Trainee - Denver](https://interviewchamp.ai/jobs/dhpace-residential-install-technician-trainee-denver-5518654008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Denver CO | On-site |  | Dec 22 |
 | **[Hunter Douglas](https://jobs.hunterdouglas.com)** | **[Product Manager I](https://interviewchamp.ai/jobs/hunterdouglas-product-manager-i-8242095003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Broomfield, CO, United States | On-site | $97k–$120k | Dec 22 |
 | **[Vicicollection](https://jobs.lever.co/vicicollection)** | **[Associate Merchandise Planner](https://interviewchamp.ai/jobs/vicicollection-associate-merchandise-planner-d7b254ce-e16d-4f63-84c1-cffab34a3f29?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | California (Remote) | Remote | $80k–$90k | Dec 22 |
-| **[Mercor](https://mercor.io)** | **[Data Partnerships Associate](https://interviewchamp.ai/jobs/mercor-data-partnerships-associate-63c60be0-6b52-4037-910f-dae8d21aa41d?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco | On-site | $120k–$130k | Dec 22 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-26 17:44 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-26 22:04 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
