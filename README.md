@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,369 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,358 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,369, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,358, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -22,7 +22,10 @@ Entry-level roles for new grads and early-career job seekers. **5,369 are live r
 - [Resume Match Checker](https://interviewchamp.ai/tools/resume-match-checker?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): Paste your resume and a job description — see your keyword match score and exactly which terms are missing. Runs in your browser.
 - [Interview Question Generator](https://interviewchamp.ai/tools/interview-question-generator?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): Pick your role, category, and level — get a realistic 8-question practice set with hints on what interviewers listen for.
 - [STAR Answer Builder](https://interviewchamp.ai/tools/star-answer-builder?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): Turn rough notes into a structured, speakable behavioral answer with live coaching flags and a speaking-time meter.
-- [Hourly to Salary Calculator](https://interviewchamp.ai/tools/hourly-to-salary?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): Convert an hourly rate to annual, monthly, and biweekly pay instantly — plus per-rate breakdowns from $15 to $150.
+- [Ghost Job Detector](https://interviewchamp.ai/tools/ghost-job-detector?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): Score any posting 0–100 for ghost-job risk using survival benchmarks from 25,608 tech listings across 1,681 companies.
+- [Offer Negotiation Calculator](https://interviewchamp.ai/tools/offer-negotiation-calculator?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): Break down base, bonus, 4-year RSU vesting, and hourly pay — then generate a polite counter-offer email script.
+- [ATS Resume Roaster](https://interviewchamp.ai/tools/resume-roaster?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): Grade your standalone resume on 7 deterministic ATS rules\: metrics density, action verbs, buzzwords, length, and formatting.
+- [Hourly to Salary Calculator](https://interviewchamp.ai/tools/hourly-to-salary?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): Convert an hourly rate to annual, monthly, and biweekly pay instantly.
 - [Annotated Resume Example](https://interviewchamp.ai/tools/resume-example?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): A real one-page resume with every section explained — headline, bullets, skills — plus a free .docx you can edit.
 - [Thank-You Email Generator](https://interviewchamp.ai/tools/thank-you-email-generator?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): Build a short, specific post-interview thank-you note in 30 seconds. No signup, nothing stored or sent.
 - [Online Code Compiler](https://interviewchamp.ai/compiler?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs): Run code in your browser across popular languages — handy for whiteboard prep and quick scratch work.
@@ -185,4 +188,4 @@ Entry-level roles for new grads and early-career job seekers. **5,369 are live r
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-26 22:04 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-27 06:01 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
