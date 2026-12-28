@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,334 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,328 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,334, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,328, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,7 @@ Entry-level roles for new grads and early-career job seekers. **5,334 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Woodard &amp; Curran](https://jobs.lever.co/woodardcurran)** | **[Environmental Technician 1](https://interviewchamp.ai/jobs/woodardcurran-environmental-technician-1-dae3db22-ae44-466b-ad32-fa3d5ca40648?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Butte, MT | On-site |  | Dec 27 |
 | **[Clera](https://jobs.ashbyhq.com/Clera)** | **[Finance Operations Associate](https://interviewchamp.ai/jobs/clera-finance-operations-associate-4381cf99-14be-4956-b2f9-9082e077c7c0?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco | On-site | $100k–$165k | Dec 27 |
 | **[Garage Door Doctor](https://jobs.ashbyhq.com/garage-door-doctor)** | **[Garage Door Install Apprentice, Houston TX](https://interviewchamp.ai/jobs/garage-door-doctor-garage-door-install-apprentice-houston-tx-7357f90c-644d-4c89-a35a-9da8802b8387?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Houston, TX | On-site |  | Dec 26 |
 | **[Cortica - Neurodevelopmental](https://job-boards.greenhouse.io/allcareers)** | **[Entry-Level Behavior Technician – Paid Training](https://interviewchamp.ai/jobs/allcareers-entry-level-behavior-technician-paid-training-8999956002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Woburn, MA | On-site |  | Dec 25 |
@@ -184,8 +185,7 @@ Entry-level roles for new grads and early-career job seekers. **5,334 are live r
 | **[Astranis](https://astranis.com)** | **[Avionics Associate Engineer (Spring 2027)](https://interviewchamp.ai/jobs/astranis-avionics-associate-engineer-spring-2027-4680323006?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco | On-site |  | Dec 22 |
 | **[The Austin Centers for Exceptional Students](https://job-boards.greenhouse.io/theaustincentersforexceptionalstudents)** | **[ACES All-Campus Hiring Event (1/30) Now Hiring! SPED Teachers, Paraprofessionals &amp; Drivers](https://interviewchamp.ai/jobs/theaustincentersforexceptionalstudents-aces-all-campus-hiring-event-1-30-now-hiring-sped-teachers-paraprofessionals-drivers-4566692009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Tempe, AZ | On-site |  | Dec 22 |
 | **[DH Pace](https://job-boards.greenhouse.io/dhpace)** | **[Residential Install Technician Trainee - Denver](https://interviewchamp.ai/jobs/dhpace-residential-install-technician-trainee-denver-5518654008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Denver CO | On-site |  | Dec 22 |
-| **[Hunter Douglas](https://jobs.hunterdouglas.com)** | **[Product Manager I](https://interviewchamp.ai/jobs/hunterdouglas-product-manager-i-8242095003?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Broomfield, CO, United States | On-site | $97k–$120k | Dec 22 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2026-12-27 19:52 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2026-12-28 01:21 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
