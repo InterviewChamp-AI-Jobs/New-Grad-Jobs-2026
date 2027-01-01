@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://interviewchamp.ai/?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs"><img src="https://interviewchamp.ai/icon.png" width="88" alt="InterviewChamp.AI"></a></p>
 
-Entry-level roles for new grads and early-career job seekers. **5,155 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
+Entry-level roles for new grads and early-career job seekers. **5,142 are live right now.** This list shows the newest 150 posted in the last 7 days and refreshes every few hours.
 
-👉 **See all 5,155, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
+👉 **See all 5,142, with filters, free and with no login: [interviewchamp.ai/jobs](https://interviewchamp.ai/jobs?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)**
 
 ## Get hired faster with InterviewChamp.AI
 
@@ -35,6 +35,9 @@ Entry-level roles for new grads and early-career job seekers. **5,155 are live r
 
 | Company | Job Title | Location | Work Model | Salary | Date Posted |
 | --- | --- | --- | --- | --- | --- |
+| **[Cortica - Neurodevelopmental](https://job-boards.greenhouse.io/allcareers)** | **[Behavior Technician (Entry-Level)](https://interviewchamp.ai/jobs/allcareers-behavior-technician-entry-level-9004743002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Mesa, Arizona | On-site |  | Jan 1 |
+| **[Cortica - Neurodevelopmental](https://job-boards.greenhouse.io/allcareers)** | **[Behavior Technician – Entry-Level \| Paid Training](https://interviewchamp.ai/jobs/allcareers-behavior-technician-entry-level-paid-training-9004739002?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Springfield, Massachusetts, United States | On-site |  | Jan 1 |
+| **[Elise AI](https://jobs.ashbyhq.com/EliseAI)** | **[Workplace Operations Associate](https://interviewchamp.ai/jobs/eliseai-workplace-operations-associate-3e00e9af-9ea9-4f79-a000-0921a98a2fe4?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco | On-site |  | Jan 1 |
 | **[Verne](https://jobs.ashbyhq.com/Verne)** | **[Go-to-Market (GTM) Associate](https://interviewchamp.ai/jobs/verne-go-to-market-gtm-associate-ceea544f-cc1f-44d4-93d4-d082fef8afad?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Francisco | On-site | $120k–$160k | Jan 1 |
 | **[Castelion Corporation](https://job-boards.greenhouse.io/castelioncorporation)** | **[Associate Supplier Quality Engineer](https://interviewchamp.ai/jobs/castelioncorporation-associate-supplier-quality-engineer-4573632009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Torrance, CA | On-site |  | Jan 1 |
 | **[Supreme Court of the United States](https://www.usajobs.gov)** | **[Police Officer (Entry-Level) - 50K Recruitment Incentive](https://interviewchamp.ai/jobs/supreme-court-of-the-united-states-usajobs-police-officer-entry-level-50k-recruitment-incentive-898372500?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Washington, District of Columbia; Montgomery County, Maryland; Prince George's County, Maryland (+3 more) | On-site | $86,530–$147,928 | Jan 1 |
@@ -182,10 +185,7 @@ Entry-level roles for new grads and early-career job seekers. **5,155 are live r
 | **[A Plus Garage Doors - Utah](https://job-boards.greenhouse.io/aputah)** | **[Garage Door Sales/Technician Apprentice](https://interviewchamp.ai/jobs/aputah-garage-door-sales-technician-apprentice-4571883009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Reno, NV | On-site | From $200k | Dec 29 |
 | **[Action Property Management](https://jobs.lever.co/actionlife)** | **[Part-Time Front Desk and Access Control Associate (Swing Shift) - Savina](https://interviewchamp.ai/jobs/actionlife-part-time-front-desk-and-access-control-associate-swing-shift-savina-5ad3761c-d6f7-4710-8800-e57618b16056?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | San Diego, CA | On-site |  | Dec 29 |
 | **[CycloKinetics](https://job-boards.greenhouse.io/cyclokinetics)** | **[Business Development Associate](https://interviewchamp.ai/jobs/cyclokinetics-business-development-associate-5521241008?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Salt Lake City, Utah | On-site |  | Dec 29 |
-| **[Cesium Astro](https://jobs.lever.co/CesiumAstro)** | **[CNC Machinist I](https://interviewchamp.ai/jobs/cesiumastro-cnc-machinist-i-de7a6b1d-1b4b-46fd-b689-ab4dfa39f62e?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Austin, TX | On-site |  | Dec 29 |
-| **[Curi Capital](https://job-boards.greenhouse.io/curicapital)** | **[Accounting Associate](https://interviewchamp.ai/jobs/curicapital-accounting-associate-4571829009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | Chicago, Illinois | On-site | $80k–$110k | Dec 29 |
-| **[Amwins](https://www.amwins.com)** | **[Associate Underwriter - Commercial Lines](https://interviewchamp.ai/jobs/amwins-associate-underwriter-commercial-lines-4571582009?utm_source=github&utm_medium=referral&utm_campaign=new_grad_jobs)** | 10 South LaSalle Street Suite 2000 Chicago, Illinois 60603 | On-site | $60k–$65k | Dec 29 |
 
 More lists: [Remote Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Jobs-2026) · [Remote Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Remote-Software-Engineer-Jobs-2026) · [Software Engineer Jobs](https://github.com/InterviewChamp-AI-Jobs/Software-Engineer-Jobs-2026) · [Internships](https://github.com/InterviewChamp-AI-Jobs/Internships-2026)
 
-Updated 2027-01-01 07:16 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
+Updated 2027-01-01 17:36 UTC. Every job links to its page on InterviewChamp.AI, which links straight to the employer's official application. Found a closed job or a wrong detail? Open an issue.
